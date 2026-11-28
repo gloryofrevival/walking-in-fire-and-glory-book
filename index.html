@@ -1,1 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Walking in Fire and Glory | Pieter Grobbelaar</title>
+  <meta name="description" content="Walking in Fire and Glory: The Life of Kingdom Momentum, Unshakable Faith, and Divine Rest by Pieter Grobbelaar. Order direct or on Amazon." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Cinzel', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#0A0908',
+              card: '#161311',
+              gold: '#D4AF37',
+              amber: '#F59E0B',
+              ember: '#EA580C',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .fire-glow {
+      box-shadow: 0 0 40px -10px rgba(234, 88, 12, 0.35);
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #FDE68A 0%, #D4AF37 50%, #B45309 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="bg-brand-dark text-stone-100 font-sans antialiased selection:bg-amber-500/30 selection:text-amber-200">
 
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 bg-brand-dark/90 backdrop-blur-md border-b border-stone-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="font-serif text-lg sm:text-xl font-bold tracking-wider gold-gradient-text">
+        GLORY OF REVIVAL
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-300">
+        <a href="#about-book" class="hover:text-amber-400 transition">The Book</a>
+        <a href="#author" class="hover:text-amber-400 transition">The Author</a>
+        <a href="#order" class="hover:text-amber-400 transition">Order Copy</a>
+      </nav>
+      <a href="#order" class="bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 text-stone-950 font-bold text-xs sm:text-sm px-4 py-2 rounded-full transition shadow-lg shadow-orange-600/20">
+        Order Now • R180
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden pt-12 pb-20 sm:pt-20 sm:pb-28 border-b border-stone-800/60">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(234,88,12,0.16),transparent_50%)] pointer-events-none"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- Left Copy -->
+      <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-semibold tracking-widest uppercase">
+          New Book Release • Glory of Revival Ministries
+        </div>
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight text-white">
+          WALKING IN <span class="gold-gradient-text block sm:inline">FIRE AND GLORY</span>
+        </h1>
+        <p class="text-lg sm:text-xl text-amber-200/90 font-serif italic">
+          The Life of Kingdom Momentum, Unshakable Faith, and Divine Rest
+        </p>
+        <p class="text-stone-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+          Step out of spiritual stagnation and into the fullness of God's manifest presence. Discover how to carry burning revival fire while anchored in unshakable peace and divine rest.
+        </p>
+
+        <!-- Primary CTAs -->
+        <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+          <a href="#order" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 text-stone-950 font-bold text-base transition shadow-xl shadow-orange-600/25 text-center">
+            Order Direct (R180)
+          </a>
+          <a href="https://www.amazon.com/s?k=Walking+in+Fire+and+Glory+Pieter+Grobbelaar" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-stone-900 hover:bg-stone-800 border border-stone-700 text-white font-semibold text-base transition text-center">
+            Available on Amazon
+          </a>
+        </div>
+        <p class="text-xs text-stone-400">
+          Written by <span class="text-stone-200 font-semibold">Pieter Grobbelaar</span> • Based in Cape Town, South Africa
+        </p>
+      </div>
+
+      <!-- Right Main Cover Image -->
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="relative w-72 sm:w-80 md:w-96 rounded-2xl overflow-hidden border-2 border-amber-500/40 fire-glow bg-stone-900">
+          <img 
+            src="assets/cover-main.jpg" 
+            alt="Walking in Fire and Glory Book Cover by Pieter Grobbelaar" 
+            class="w-full h-auto object-cover block"
+          />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About the Book & Promo Flyer Section -->
+  <section id="about-book" class="py-20 bg-stone-950/60 border-b border-stone-800/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- Promo Cover Graphic (Matches cover-author.jpeg) -->
+      <div class="lg:col-span-5 order-2 lg:order-1 flex justify-center">
+        <div class="w-full max-w-md rounded-2xl overflow-hidden border border-stone-800 shadow-2xl bg-stone-900">
+          <img 
+            src="assets/cover-author.jpeg" 
+            alt="Walking in Fire and Glory New Book Release Promo" 
+            class="w-full h-auto object-contain block"
+          />
+        </div>
+      </div>
+
+      <!-- Book Message -->
+      <div class="lg:col-span-7 order-1 lg:order-2 space-y-6">
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">
+          Ignite Your Walk With <span class="gold-gradient-text">Kingdom Momentum</span>
+        </h2>
+        <p class="text-stone-300 leading-relaxed text-base sm:text-lg">
+          Many believers oscillate between spiritual burnout and spiritual dryness. In <em>Walking in Fire and Glory</em>, Pieter Grobbelaar unpacks the biblical rhythm of advancing in bold faith without losing the intimacy of God's presence.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-4 pt-2">
+          <div class="p-5 rounded-xl bg-brand-card border border-stone-800">
+            <h3 class="font-serif text-amber-400 font-bold text-lg mb-1">Unshakable Faith</h3>
+            <p class="text-sm text-stone-400">Stand firm on the uncompromising authority of Scripture in every season of testing.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-brand-card border border-stone-800">
+            <h3 class="font-serif text-amber-400 font-bold text-lg mb-1">Divine Rest</h3>
+            <p class="text-sm text-stone-400">Minister and live from a place of overflow rather than human striving.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-brand-card border border-stone-800">
+            <h3 class="font-serif text-amber-400 font-bold text-lg mb-1">Flames of Fire</h3>
+            <p class="text-sm text-stone-400">Refuse a stationary spiritual life and step boldly into your prophetic calling.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-brand-card border border-stone-800">
+            <h3 class="font-serif text-amber-400 font-bold text-lg mb-1">Manifest Glory</h3>
+            <p class="text-sm text-stone-400">Cultivate an atmosphere where the fullness of the Holy Spirit transforms lives.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About the Author Section -->
+  <section id="author" class="py-20 border-b border-stone-800/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- Author Text -->
+      <div class="lg:col-span-6 space-y-6">
+        <div class="text-amber-400 font-semibold text-xs tracking-widest uppercase">About the Author</div>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Pieter Grobbelaar</h2>
+        <p class="text-stone-300 leading-relaxed">
+          Pieter Grobbelaar is a passionate author, revivalist, and apostolic teacher dedicated to awakening the body of Christ to the fullness of the Holy Spirit. Based in Cape Town, South Africa, Pieter ministers with a profound burden for the transformation of believers through the fire of God, radical love, and unyielding kingdom momentum.
+        </p>
+        <p class="text-stone-300 leading-relaxed">
+          As the founder of <strong>Glory of Revival Ministries</strong>, Pieter preaches the gospel with signs following, equipping leaders and calling the church out of complacency and into the manifest glory of God. He currently resides in Cape Town with his family, continuing to write, mentor, and labor for the global outpouring of God's glory.
+        </p>
+      </div>
+
+      <!-- Author Graphic (Full Square Preserved so No Text is Cropped) -->
+      <div class="lg:col-span-6 flex justify-center">
+        <div class="w-full max-w-lg rounded-2xl overflow-hidden border border-amber-500/30 shadow-2xl bg-stone-900">
+          <img 
+            src="assets/author-portrait.jpg" 
+            alt="Pieter Grobbelaar - Embracing His Presence - Glory of Revival Ministries" 
+            class="w-full h-auto object-contain block"
+          />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Order Section -->
+  <section id="order" class="py-20 bg-gradient-to-b from-stone-950 to-brand-dark">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center space-y-8">
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">
+        Get Your Copy Today
+      </h2>
+      <p class="text-stone-300 max-w-xl mx-auto">
+        Order directly from Glory of Revival Ministries in South Africa for <span class="text-amber-400 font-bold">R180 per book</span>, or order worldwide via Amazon in print and e-book formats.
+      </p>
+
+      <div class="grid md:grid-cols-2 gap-6 text-left pt-4">
+        <!-- Direct SA Order Card -->
+        <div class="p-8 rounded-2xl bg-brand-card border border-amber-500/40 fire-glow flex flex-col justify-between space-y-6">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 text-xs font-bold uppercase mb-3">
+              South Africa Direct
+            </span>
+            <h3 class="font-serif text-2xl font-bold text-white">Direct Ministry Order</h3>
+            <div class="mt-2 text-3xl font-extrabold text-amber-400">R180 <span class="text-sm font-normal text-stone-400">/ per book</span></div>
+            <p class="mt-4 text-sm text-stone-300 leading-relaxed">
+              Message us directly on WhatsApp or via email to arrange payment and delivery or collection in Cape Town.
+            </p>
+          </div>
+          <div class="space-y-3 pt-2">
+            <a href="https://wa.me/27711203043?text=Hello%20Pieter%2C%20I%20would%20like%20to%20order%20a%20copy%20of%20Walking%20in%20Fire%20and%20Glory%20(R180)." target="_blank" rel="noopener noreferrer" class="block w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-center transition">
+              Order via WhatsApp (071 120 3043)
+            </a>
+            <a href="mailto:gloryofrevival@outlook.com?subject=Book%20Order%3A%20Walking%20in%20Fire%20and%20Glory" class="block w-full py-3 px-4 rounded-xl bg-stone-800 hover:bg-stone-700 text-stone-200 font-semibold text-sm text-center transition">
+              Email: gloryofrevival@outlook.com
+            </a>
+          </div>
+        </div>
+
+        <!-- International Amazon Card -->
+        <div class="p-8 rounded-2xl bg-brand-card border border-stone-800 flex flex-col justify-between space-y-6">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-stone-800 text-stone-300 text-xs font-bold uppercase mb-3">
+              International & Kindle
+            </span>
+            <h3 class="font-serif text-2xl font-bold text-white">Amazon Store</h3>
+            <div class="mt-2 text-2xl font-bold text-stone-200">Print & E-Book</div>
+            <p class="mt-4 text-sm text-stone-300 leading-relaxed">
+              Ordering outside South Africa or prefer reading on Kindle? Get instant digital delivery or international shipping on Amazon.
+            </p>
+          </div>
+          <div class="pt-2">
+            <a href="https://www.amazon.com/s?k=Walking+in+Fire+and+Glory+Pieter+Grobbelaar" target="_blank" rel="noopener noreferrer" class="block w-full py-3.5 px-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold text-center transition">
+              Buy on Amazon
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 border-t border-stone-800/80 text-center text-sm text-stone-400">
+    <div class="max-w-6xl mx-auto px-4 space-y-2">
+      <p class="font-serif text-stone-200 font-semibold">Glory of Revival Ministries • Pieter Grobbelaar</p>
+      <p>Call / WhatsApp: 071 120 3043 • Email: gloryofrevival@outlook.com</p>
+      <p class="text-xs text-stone-500 pt-2">&copy; 2026 Pieter Grobbelaar. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
